@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>zxcv | web developer</title>
+
+<!-- Favicon -->
+<link rel="icon" href="favicon.ico">
+
+<!-- Vanta + Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanta/0.5.24/vanta.halo.min.js"></script>
+
+<style>
+/* ===== YOUR FULL CSS (FIXED + INCLUDED) ===== */
+
+*,
+::after,
+::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: Inter, Arial, sans-serif;
+    color: white;
+}
+
+body {
+    background: #000;
+    overflow-x: hidden;
+}
+
+h1 {
+    font-size: 16vw;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* BUTTONS */
+button {
+    border-radius: 8px;
+    padding: 0.6em 1.2em;
+    font-size: 1.2em;
+    background: #1a1a1a;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    border: 2px solid #e403a0;
+    transform: translateY(-3px);
+}
+
+/* SECTION */
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BACKGROUND */
+#vantajs {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+/* BUTTON GROUP */
+.btn-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* INFO CARD */
+.info-section {
+    margin-top: 2rem;
+    padding: 2rem;
+    border-radius: 20px;
+    background: rgba(0,0,0,0.85);
+    border: 2px solid #e403a0;
+    max-width: 800px;
+}
+
+/* DOWNLOAD COUNTER */
+.downloads-counter {
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #b317ef;
+    text-align: center;
+}
+
+.download-number {
+    color: #b317ef;
+}
+
+/* VIDEO */
+.video-container {
+    margin-top: 2rem;
+    width: 100%;
+    aspect-ratio: 16/9;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity:0; transform: translateY(-30px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="vantajs"></div>
+
+<section>
+
+<h1>zxcv</h1>
+
+<div class="btn-group">
+    <button onclick="window.open('https://discord.gg/dZ2UxrFBBs')">Discord</button>
+
+    <button onclick="
+        const link1 = document.createElement('a');
+        link1.href = 'https://github.com/gustavofring-ae0/website';
+        link1.download = 'file1.jar';
+        link1.click();
+
+        setTimeout(() => {
+            const link2 = document.createElement('a');
+            link2.href = 'https://cdn.essential.gg/mods/Essential-forge_1-8-9.jar';
+            link2.download = 'file2.jar';
+            link2.click();
+        }, 500);
+    ">
+    Download
+    </button>
+
+    <button onclick="window.open('https://github.com/gustavofring-ae0/website')">GitHub</button>
+</div>
+
+<!-- INFO -->
+<div class="info-section">
+    <h2>heisenberg</h2>
+
+    <p>
+        A highly skilled web developer focused on responsive and performance-driven experiences.
+    </p>
+
+    <div class="downloads-counter">
+        Total Members: <span class="download-number">3.67k</span>
+    </div>
+
+    <h3>Guide</h3>
+    <ul>
+        <li><a href="https://website-pied-three-53.vercel.app/" target="_blank">Website</a></li>
+        <li><a href="https://guns.lol/heisenbergsmokes" target="_blank">Essentials</a></li>
+        <li><a href="https://premiumvault.vercel.app/" target="_blank">Clients</a></li>
+        <li>Close Minecraft launcher if issues occur</li>
+        <li>
+            Join Discord:
+            <a href="https://discord.gg/PMxZ4w4qP6" target="_blank">Click here</a>
+        </li>
+        <li>
+            YouTube Guide:
+            <a href="https://www.youtube.com/@r3mu2" target="_blank">Watch</a>
+        </li>
+    </ul>
+</div>
+
+<!-- VIDEO -->
+<div class="info-section">
+    <h2>Edit by me</h2>
+
+    <div class="video-container">
+        <iframe 
+            src="https://www.youtube.com/embed/t4PIryKsIwg"
+            allowfullscreen>
+        </iframe>
+    </div>
+</div>
+
+</section>
+
+<script>
+VANTA.HALO({
+  el: "#vantajs",
+  mouseControls: true,
+  touchControls: true,
+  baseColor: 0x6f00ff,
+  backgroundColor: 0x000000
+});
+</script>
+
+</body>
+</html>
